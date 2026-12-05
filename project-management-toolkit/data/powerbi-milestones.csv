@@ -1,8 +1,0 @@
-MilestoneID,Milestone,TargetDate,OwnerRole,Status,AcceptanceEvidence
-M01,Project charter authorised,2026-12-11,Project Sponsor,In Progress,Approved charter
-M02,Requirements signed off,2026-12-14,Operations Lead,In Progress,Requirements baseline
-M03,Solution design approved,2026-12-18,Project Sponsor,Not Started,Design approval
-M04,Tracker and register ready,2026-12-23,Operations Analyst,Not Started,Reviewed tools
-M05,Technical environment ready,2026-12-29,IT Support Lead,Not Started,Readiness confirmation
-M06,Testing and UAT complete,2027-01-05,Operations Lead,Not Started,Test and acceptance records
-M07,Handover and closure,2027-01-06,Project Sponsor,Not Started,Handover and closure report
