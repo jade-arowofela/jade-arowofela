@@ -1,0 +1,6 @@
+RiskID,RiskDescription,Probability,Impact,Score,Status,OwnerRole,Mitigation,ReviewDate
+R01,IT environment may not be ready before integrated testing,4,5,20,Open,IT Support Lead,"Confirm readiness criteria, access and support date; escalate slippage.",2026-12-18
+R02,Key users may be unavailable for UAT,3,4,12,Open,Operations Lead,"Nominate users and backups; reserve testing time in advance.",2026-12-18
+R03,Delayed design approval may affect build start,3,4,12,Open,Project Sponsor,"Set review deadline and escalate overdue decisions.",2026-12-16
+R04,Poor source data quality may affect tracker migration,3,3,9,Monitoring,Operations Analyst,"Agree validation rules and sample-check records.",2026-12-21
+R05,Compressed timeline may leave insufficient contingency,4,4,16,Open,Project Coordinator,"Track critical path, parallel work and early warning indicators.",2026-12-18
