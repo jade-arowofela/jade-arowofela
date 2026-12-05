@@ -8,9 +8,9 @@
 | Organisation | Northstar Client Services (Fictional) |
 | Project Sponsor | Head of Operations |
 | Project Coordinator | Omojadesola Arowofela |
-| Project Duration | 8 weeks |
+| Project Duration | 6 weeks |
 | Project Status | Proposed |
-| Document Version | 1.0 |
+| Document Version | 1.1 |
 
 ## 2. Project Background
 
@@ -34,7 +34,7 @@ These challenges affect service efficiency and the overall client experience.
 
 ## 4. Project Aim
 
-To design and implement an improved appointment-booking and client follow-up process within eight weeks, improving administrative efficiency, information accessibility and operational visibility.
+To design and implement an improved appointment-booking and client follow-up process within six weeks, improving administrative efficiency, information accessibility and operational visibility.
 
 ## 5. Project Objectives
 
@@ -95,15 +95,18 @@ The project will aim to:
 
 ## 9. High-Level Timeline
 
-| Phase | Duration |
+The six-week baseline reflects a compressed delivery approach. Activities are sequenced and, where practical, run in parallel. The detailed schedule identifies dependencies and the critical testing and approval path.
+
+| Phase | Planned timing |
 |---|---|
-| Project Initiation | Week 1 |
-| Requirements Gathering | Week 2 |
-| Solution Design | Week 3 |
-| Development and Documentation | Weeks 4–5 |
-| Testing and Quality Assurance | Week 6 |
-| Training and Implementation | Week 7 |
-| Review and Closure | Week 8 |
+| Initiation and authorisation | Week 1 |
+| Requirements and process analysis | Weeks 1–2 |
+| Solution design | Weeks 2–3 |
+| Tracker, register, dashboard and SOP development | Weeks 3–5 |
+| Technical readiness and test preparation | Weeks 4–5 |
+| Integrated testing, defect resolution and user acceptance | Week 6 |
+| Training, release approval and handover | Week 6 |
+| Closure and lessons learned | Week 6 |
 
 ## 10. Key Risks and Constraints
 
@@ -114,6 +117,7 @@ The project will aim to:
 | Implementation delays | Missed milestones | Monitor progress and dependencies |
 | Limited technical support | Delayed development | Agree support arrangements early |
 | Inadequate user training | Operational disruption | Provide guidance and practical demonstrations |
+| Compressed six-week timeline | Limited contingency and pressure on testing or approvals | Track critical dependencies, agree priorities and escalate forecast slippage early |
 
 ## 11. Project Success Criteria
 
@@ -131,6 +135,8 @@ The project will be considered successful when:
 The Project Coordinator will oversee day-to-day coordination, maintain project documentation, track actions and risks, and provide weekly progress updates.
 
 The Project Sponsor will approve major project decisions, resolve escalated issues and authorise significant changes to project scope.
+
+Any forecast threat to the six-week deadline, scope, quality or acceptance criteria must be escalated promptly with options and an impact assessment.
 
 ## 13. Approval
 
