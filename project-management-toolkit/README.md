@@ -21,6 +21,8 @@ This case study demonstrates how a project coordinator can structure and maintai
 | 04 | [Project Schedule and Gantt Overview](04-project-schedule-and-gantt.md) | Sets out activities, durations, sequencing, dependencies and milestones |
 | 05 | [RAID Log](05-raid-log.md) | Tracks risks, assumptions, issues and dependencies with responses and owners |
 | 06 | [Stakeholder Register and Communication Plan](06-stakeholder-register-and-communication-plan.md) | Identifies stakeholders and plans engagement and communications |
+| 07 | [Project Status Report](07-project-status-report.md) | Demonstrates RAG reporting, milestone tracking, escalation and next-period priorities |
+| 08 | [Actions, Decisions and Change Logs](08-project-control-logs.md) | Demonstrates follow-up ownership, decision traceability and formal change control |
 
 ## How to review this portfolio
 
@@ -41,6 +43,6 @@ This case study demonstrates how a project coordinator can structure and maintai
 
 ## Limitations and next development steps
 
-This is a planning-document portfolio, not evidence that the fictional project was implemented or that the proposed benefits were achieved. The next portfolio iteration can add a sample status report, change log, decision log, test and acceptance checklist, benefits-realisation plan and a dashboard using clearly labelled synthetic data.
+This is a planning-document portfolio, not evidence that the fictional project was implemented or that the proposed benefits were achieved. The next portfolio iteration can add a test and acceptance checklist, benefits-realisation plan and a dashboard using clearly labelled synthetic data.
 
 All dates and resource assignments should be baselined only after confirming a real project start date, working calendar and resource availability.
