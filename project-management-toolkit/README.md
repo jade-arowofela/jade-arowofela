@@ -23,6 +23,7 @@ This case study demonstrates how a project coordinator can structure and maintai
 | 06 | [Stakeholder Register and Communication Plan](06-stakeholder-register-and-communication-plan.md) | Identifies stakeholders and plans engagement and communications |
 | 07 | [Project Status Report](07-project-status-report.md) | Demonstrates RAG reporting, milestone tracking, escalation and next-period priorities |
 | 08 | [Actions, Decisions and Change Logs](08-project-control-logs.md) | Demonstrates follow-up ownership, decision traceability and formal change control |
+| 09 | [Excel Project Management Tracker](excel-project-management-tracker/README.md) | Introduces a spreadsheet-based task, milestone, risk and action tracking tool |
 
 ## How to review this portfolio
 
