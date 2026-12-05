@@ -1,0 +1,6 @@
+ActionID,Action,OwnerRole,DateRaised,DueDate,Status,UpdateEvidence
+A01,Confirm sponsor review date for solution design,Project Coordinator,2026-12-05,2026-12-09,Open,Illustrative sample action
+A02,Confirm IT environment readiness criteria,IT Support Lead,2026-12-05,2026-12-18,Open,Illustrative sample action
+A03,Nominate UAT representatives and backups,Operations Lead,2026-12-05,2026-12-18,Open,Illustrative sample action
+A04,Draft test scenarios against approved requirements,Operations Analyst,2026-12-05,2026-12-30,Not Started,Illustrative sample action
+A05,Confirm training approach and attendance,Training Lead,2026-12-05,2026-12-29,Not Started,Illustrative sample action
