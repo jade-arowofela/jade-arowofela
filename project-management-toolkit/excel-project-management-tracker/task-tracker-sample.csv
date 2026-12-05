@@ -1,0 +1,18 @@
+Task ID,Workstream,Task / Activity,Owner Role,Start (illustrative),Due (illustrative),Status,Progress %,Dependency / Notes
+T001,Initiation,Confirm project objectives and success measures,Project Coordinator,2026-12-07,2026-12-08,Complete,100%,Charter draft prepared
+T002,Initiation,Identify stakeholders and approval roles,Project Coordinator,2026-12-07,2026-12-09,Complete,100%,Stakeholder register drafted
+T003,Initiation,Obtain project charter approval,Project Sponsor,2026-12-09,2026-12-11,In Progress,50%,Sponsor approval required
+T004,Analysis,Review current appointment process,Operations Analyst,2026-12-08,2026-12-11,Complete,100%,Access to process information
+T005,Analysis,Document business and functional requirements,Operations Analyst,2026-12-10,2026-12-14,In Progress,60%,Consult users
+T006,Design,Design appointment tracker,Operations Analyst,2026-12-14,2026-12-16,Not Started,0%,Requirements sign-off
+T007,Design,Design follow-up register and SOP,Operations Analyst,2026-12-14,2026-12-17,Not Started,0%,Requirements sign-off
+T008,Design,Approve solution design,Project Sponsor,2026-12-17,2026-12-18,Not Started,0%,Design review
+T009,Build,Develop appointment tracker,Operations Analyst,2026-12-18,2026-12-23,Not Started,0%,Approved design
+T010,Build,Develop follow-up register,Operations Analyst,2026-12-18,2026-12-23,Not Started,0%,Approved design
+T011,Build,Develop operational dashboard,Reporting Analyst,2026-12-21,2026-12-29,Not Started,0%,KPI definitions
+T012,Technical,Confirm test environment readiness,IT Support Lead,2026-12-14,2026-12-29,Not Started,0%,IT access and support
+T013,Testing,Prepare test scenarios and acceptance criteria,Operations Analyst,2026-12-28,2026-12-30,Not Started,0%,Approved requirements
+T014,Testing,Complete integrated testing and defect review,Project Team,2026-12-31,2027-01-04,Not Started,0%,Environment ready
+T015,Acceptance,Complete user acceptance testing,Operations Lead,2027-01-04,2027-01-05,Not Started,0%,Testing exit criteria
+T016,Implementation,Deliver user training and handover,Training Lead,2027-01-05,2027-01-06,Not Started,0%,UAT acceptance
+T017,Closure,Obtain sponsor acceptance and close project,Project Sponsor,2027-01-06,2027-01-06,Not Started,0%,All deliverables accepted
