@@ -1,10 +1,11 @@
-
 # Omojadesola Arowofela
 
 ### Project Coordination | PMO Support | Operations | Business Improvement
 
 Lagos, Nigeria  
 Email: jadesola198@gmail.com
+
+**Portfolio:** [GitHub Project Management Portfolio](project-management-toolkit/README.md)
 
 ## Professional Profile
 
@@ -43,19 +44,16 @@ Additional experience includes customer-facing retail and event service, freelan
 - **AgilePM Foundation** — APMG
 - **Level 5 TEFL Diploma** — 168-hour qualification
 
-## Portfolio Projects
+## Selected Portfolio Project
 
-| Project Area | Description |
-|---|---|
-| Project Management Toolkit | Project charter, delivery plan, schedule, RAID log, stakeholder register and status reporting |
-| Operations & Administration | Administrative trackers, SOPs, workflow documentation and service improvement |
-| Power BI & Reporting | Sample datasets, dashboard concepts, KPI definitions and reporting analysis |
-| Business Improvement | Process maps, root-cause analysis, recommendations and implementation plans |
+### Appointment Booking and Client Follow-Up Improvement
+A fictional six-week operational improvement project demonstrating project initiation, scope definition, work breakdown, schedule planning, RAID management and stakeholder communications.
 
+**[Explore the project documents](project-management-toolkit/README.md)**
 
 ## Technical Tools
 
-Power BI · Microsoft Excel · SharePoint · Microsoft 365 · OneNote · Delius CRM
+Power BI · Microsoft Excel · SharePoint · Microsoft 365 · OneNote · Delius CRM · GitHub
 
 ## Contact
 
@@ -65,3 +63,5 @@ For opportunities in project coordination, PMO support, operations and business 
 - Location: Lagos, Nigeria
 
 ---
+
+*Portfolio case study is fictional and illustrative. It is not a record of a commissioned client project or actual employer delivery.*
